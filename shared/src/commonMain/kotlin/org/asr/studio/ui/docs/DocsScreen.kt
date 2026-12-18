@@ -380,7 +380,6 @@ ros2 topic echo /asr_android_168/camera/image/compressed
             DocBullet("/imu", "sensor_msgs/msg/Imu — fused orientation, angular velocity, and acceleration fields")
             DocBullet("/camera/image/compressed", "sensor_msgs/msg/CompressedImage — compressed camera frames")
             DocBullet("/camera/camera_info", "sensor_msgs/msg/CameraInfo — calibration and image dimensions")
-            DocBullet("/motion/steps", "std_msgs/msg/UInt32 — available on devices with a step counter")
         }
 
         DocCard(title = "Location, battery, and environment", icon = Icons.Default.Sensors) {
